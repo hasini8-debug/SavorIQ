@@ -1,4 +1,4 @@
-### Savoriq 🍊
+# Savoriq 🍊
 
 Restaurant Review Sentiment Analysis
 Savoriq is a machine learning-based web application that analyzes restaurant customer reviews and classifies their sentiment as positive or negative.
@@ -26,7 +26,7 @@ Savoriq is a machine learning-based web application that analyzes restaurant cus
 pip install -r requirements.txt
 streamlit run app.py
 
-# Developer
+### Developer
 
 Designed and developed by Hasini.
 © 2026 Savoriq. All rights reserved.
